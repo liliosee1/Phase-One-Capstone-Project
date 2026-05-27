@@ -9,6 +9,7 @@ export function getFavorites() {
     console.error('Failed to read favorites from localStorage:', err);
     return [];
   }
+  
 }
 
 function saveFavorites(favorites) {
