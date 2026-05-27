@@ -1,5 +1,5 @@
 
-import { addFavorite, removeFavorite, isFavorite, getFavorites } from './js/favorites.js';
+import { addFavorite, removeFavorite, isFavorite, getFavorites } from './js/storage.js';
   import { fetchBooks, searchBooks } from './js/fetchBooks.js';
 
   let currentBooks = [];
@@ -10,7 +10,6 @@ import { addFavorite, removeFavorite, isFavorite, getFavorites } from './js/favo
     t.classList.remove('hidden');
     setTimeout(() => t.classList.add('hidden'), 2800);
   }
-
   function showLoading() {
     const grid = document.getElementById('booksGrid');
     const state = document.getElementById('stateBox');
